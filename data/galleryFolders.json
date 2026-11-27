@@ -1,0 +1,162 @@
+[
+  {
+    "id": "event-sushi-omakase",
+    "name": "Japanese Sushi, Sashimi & Omakase Mastery",
+    "description": "Handcrafted nigiri, sashimi carving, and precision knife artistry showcasing Master Sushi Chef M.B. Tamang's Japanese culinary repertoire.",
+    "date": "Master Sushi Showcase",
+    "coverImage": "/images/gallery/creation-01.jpg",
+    "order": 1,
+    "images": [
+      {
+        "id": "su-1",
+        "title": "Master Omakase Sushi & Sashimi Assortment",
+        "url": "/images/gallery/creation-01.jpg",
+        "thumbnailUrl": "/images/gallery/creation-01.jpg",
+        "category": "Master Sushi",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      },
+      {
+        "id": "su-2",
+        "title": "Yin-Yang Lobster & Singapore Tiger Prawns",
+        "url": "/images/gallery/creation-02.jpg",
+        "thumbnailUrl": "/images/gallery/creation-02.jpg",
+        "category": "Signature Seafood",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      },
+      {
+        "id": "su-3",
+        "title": "Cantonese Crystal Har Gow & Dim Sum Basket",
+        "url": "/images/gallery/creation-04.jpg",
+        "thumbnailUrl": "/images/gallery/creation-04.jpg",
+        "category": "Dim Sum",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      }
+    ]
+  },
+  {
+    "id": "event-pan-asian-festivals",
+    "name": "International Thai & Chinese Food Festivals",
+    "description": "Award-winning culinary showcases across Kunming Xinghua International Resort (China), Kolkata luxury hotels, and Nepal — featuring Thai, Yin-Yang Chinese, and signature seafood.",
+    "date": "China, India & Thailand • 2009 – 2018",
+    "coverImage": "/images/gallery/creation-03.jpg",
+    "order": 2,
+    "images": [
+      {
+        "id": "pa-1",
+        "title": "Royal Thai Crispy Sea Bass & Green Curry",
+        "url": "/images/gallery/creation-03.jpg",
+        "thumbnailUrl": "/images/gallery/creation-03.jpg",
+        "category": "Thai Cuisine",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      },
+      {
+        "id": "pa-2",
+        "title": "Yin-Yang Seafood Platter (Lobster, Crab & Prawns)",
+        "url": "/images/gallery/creation-02.jpg",
+        "thumbnailUrl": "/images/gallery/creation-02.jpg",
+        "category": "Yin-Yang Chinese",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      },
+      {
+        "id": "pa-3",
+        "title": "Mongolian Fire-Seared Lamb, Calamari & Vegetable Carving",
+        "url": "/images/gallery/creation-07.jpg",
+        "thumbnailUrl": "/images/gallery/creation-07.jpg",
+        "category": "Mongolian Live Theatre",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      },
+      {
+        "id": "pa-4",
+        "title": "Deep-Fried Fresh Milk & Grilled Chocolate Banana Trio",
+        "url": "/images/gallery/creation-08.jpg",
+        "thumbnailUrl": "/images/gallery/creation-08.jpg",
+        "category": "Oriental Pastry",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      }
+    ]
+  },
+  {
+    "id": "event-nepalese-heritage",
+    "name": "Nepalese Culinary Heritage & Food Advocacy",
+    "description": "Researching, preserving, and elevating indigenous Nepalese ingredients, traditional brassware thalis, and Himalayan gastronomy onto the international stage.",
+    "date": "Kathmandu, Nepal • Advocacy",
+    "coverImage": "/images/gallery/creation-05.jpg",
+    "order": 3,
+    "images": [
+      {
+        "id": "nh-1",
+        "title": "Authentic Himalayan Royal Thali & Momo",
+        "url": "/images/gallery/creation-05.jpg",
+        "thumbnailUrl": "/images/gallery/creation-05.jpg",
+        "category": "Nepalese Heritage",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      },
+      {
+        "id": "nh-2",
+        "title": "Tandoor Charred Prawns & Saffron Skewers",
+        "url": "/images/gallery/creation-06.jpg",
+        "thumbnailUrl": "/images/gallery/creation-06.jpg",
+        "category": "Indian & Tandoor",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      }
+    ]
+  },
+  {
+    "id": "event-culinary-academy",
+    "name": "Culinary Instruction & Live Theatre Demonstrations",
+    "description": "Hands-on training demonstrations at MSV Global Hospitality and Radisson Consultancy Hotel Training Center — inspiring and training future culinary professionals.",
+    "date": "Kathmandu • 2022 – Present",
+    "coverImage": "/images/gallery/creation-07.jpg",
+    "order": 4,
+    "images": [
+      {
+        "id": "ca-1",
+        "title": "Vegetable Carving & Wok Theatre Presentation",
+        "url": "/images/gallery/creation-07.jpg",
+        "thumbnailUrl": "/images/gallery/creation-07.jpg",
+        "category": "Culinary Arts",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      },
+      {
+        "id": "ca-2",
+        "title": "Steamed Dim Sum & Bamboo Craftsmanship",
+        "url": "/images/gallery/creation-04.jpg",
+        "thumbnailUrl": "/images/gallery/creation-04.jpg",
+        "category": "Instruction",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      },
+      {
+        "id": "ca-3",
+        "title": "Signature Oriental Dessert Plating",
+        "url": "/images/gallery/creation-08.jpg",
+        "thumbnailUrl": "/images/gallery/creation-08.jpg",
+        "category": "Pastry & Plating",
+        "width": 1152,
+        "height": 864,
+        "aspectRatio": 1.33
+      }
+    ]
+  }
+]

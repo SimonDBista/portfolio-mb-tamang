@@ -1,0 +1,98 @@
+[
+  {
+    "id": "award-master-chef-2026",
+    "title": "Master Chef Award 2026",
+    "category": "National Culinary Honor",
+    "organization": "Chef Association of Nepal",
+    "year": "2026",
+    "level": "Master Chef Distinction",
+    "icon": "trophy",
+    "description": "Conferred by the Chef Association of Nepal in recognition of over two decades of culinary leadership, Pan Asian mastery, culinary instruction, and advocacy for Nepalese food heritage.",
+    "highlights": [
+      "Highest national Master Chef recognition in Nepal",
+      "Honored for international culinary standards & mentorship",
+      "Recognized advocate for authentic Nepalese cuisine (नेपाली खाद्य अभियन्ता)"
+    ],
+    "order": 1
+  },
+  {
+    "id": "award-star-chef-2024",
+    "title": "Star Chef Award 2024",
+    "category": "Culinary Excellence",
+    "organization": "Hospitality & Culinary Industry Honor",
+    "year": "2024",
+    "level": "Star Chef Laureate",
+    "icon": "star",
+    "description": "Awarded for outstanding culinary artistry, innovation in Pan Asian and Japanese sushi gastronomy, and inspiring leadership across commercial kitchens and training centers.",
+    "highlights": [
+      "Mastery in Japanese Sushi, Sashimi & Pan Asian plating",
+      "Consistent excellence in kitchen brigade leadership",
+      "Mentoring future hospitality professionals in Kathmandu"
+    ],
+    "order": 2
+  },
+  {
+    "id": "award-icon-2023",
+    "title": "International Chef Icon Award 2023",
+    "category": "International Recognition",
+    "organization": "Global Culinary Distinction",
+    "year": "2023",
+    "level": "International Icon",
+    "icon": "award",
+    "description": "Honoring Chef M.B. Tamang's cross-border culinary career spanning Nepal, India, Thailand, Bangladesh, and China, uniting traditional knowledge with modern presentation.",
+    "highlights": [
+      "22+ years of multi-country hospitality leadership",
+      "Cross-cultural mastery of Asian, Indian & Continental cuisines",
+      "Commitment to culinary education and kitchen discipline"
+    ],
+    "order": 3
+  },
+  {
+    "id": "award-thai-festival-2018",
+    "title": "Thai Food Festival Award 2018",
+    "category": "International Festival Honor",
+    "organization": "Kunming Xinghua International Resort & Hotel (China)",
+    "year": "2018",
+    "level": "Festival Featured Chef",
+    "icon": "trophy",
+    "description": "Recognized in Kunming, China for orchestrating an acclaimed Thai Food Festival showcasing authentic royal Thai flavors, signature seafood dishes, and artistic presentation.",
+    "highlights": [
+      "Represented authentic Thai gastronomy on the Chinese stage",
+      "Showcased live culinary theatre & intricate garnishes",
+      "Delivered signature seafood & aromatic curry showcases"
+    ],
+    "order": 4
+  },
+  {
+    "id": "award-festival-organizer-2009",
+    "title": "Chinese & Thai Food Festival Leadership",
+    "category": "Culinary Festival Organization",
+    "organization": "The Rose Restaurant & Hotel Madhulika",
+    "year": "2009",
+    "level": "Dual Festival Organizer",
+    "icon": "award",
+    "description": "Successfully organized the Chinese Food Festival twice at The Rose Restaurant and the Thai Food Festival twice at Hotel Madhulika, curating authentic themed menus and live dining experiences.",
+    "highlights": [
+      "Organized Chinese Food Festival twice (2009)",
+      "Organized Thai Food Festival twice (2009)",
+      "Directed festival menu engineering & brigade execution"
+    ],
+    "order": 5
+  },
+  {
+    "id": "award-ctevt-pedagogy",
+    "title": "CTEVT Level 2 & Senior Culinary Instruction",
+    "category": "Vocational & Academic Credential",
+    "organization": "CTEVT & MSV Global Hospitality Training Center",
+    "year": "2020 – Present",
+    "level": "Kitchen Director & Senior Instructor",
+    "icon": "grad",
+    "description": "Certified under CTEVT Level 2 and Penguin School of Hotel Management (3-Year Diploma), leading professional culinary education platforms and HACCP food safety training.",
+    "highlights": [
+      "CTEVT Level 2 Vocational Certification (2020)",
+      "3-Year Diploma in Hotel Management (Bharat University)",
+      "Fire Safety & Commercial Kitchen HACCP Governance"
+    ],
+    "order": 6
+  }
+]

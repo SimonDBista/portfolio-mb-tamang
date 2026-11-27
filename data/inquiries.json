@@ -1,0 +1,22 @@
+[
+  {
+    "id": "inq-1732431000000-sample1",
+    "name": "Aarav Shrestha",
+    "email": "aarav.shrestha@himalayanhospitality.com",
+    "phone": "+977 9841002233",
+    "inquiryType": "Executive Chef / Culinary Consulting",
+    "message": "Dear Chef M.B. Tamang, we are launching a Pan-Asian and Omakase Sushi dining concept in Kathmandu and would love to discuss menu engineering and kitchen brigade training with you.",
+    "createdAt": "2026-11-23T14:30:00.000Z",
+    "read": false
+  },
+  {
+    "id": "inq-1732432000000-sample2",
+    "name": "Sora Takahashi",
+    "email": "sora.t@asianculinaryforum.org",
+    "phone": "+66 812345678",
+    "inquiryType": "Private Dining & Masterclass",
+    "message": "We would be honored to invite Master Chef M.B. Tamang to headline a Pan-Asian & Nepalese Culinary Heritage showcase and sushi masterclass next quarter.",
+    "createdAt": "2026-11-24T09:15:00.000Z",
+    "read": false
+  }
+]

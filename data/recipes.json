@@ -1,0 +1,30 @@
+[
+  {
+    "id": "recipe-omakase-sushi",
+    "title": "Master Omakase Sushi & Gold-Leaf Nigiri Selection",
+    "image": "/images/gallery/creation-01.jpg",
+    "description": "Hand-pressed seasoned shari topped with torched otoro, Atlantic salmon, hamachi, and Hokkaido scallop, finished with fresh grated wasabi, pickled ginger, and delicate shiso.",
+    "order": 1
+  },
+  {
+    "id": "recipe-yinyang-seafood",
+    "title": "Yin-Yang Signature Lobster & Singapore Chili Jumbo Prawns",
+    "image": "/images/gallery/creation-02.jpg",
+    "description": "Wok-seared lobster tail and jumbo tiger prawns finished in dual Yin-Yang aromatic sauces — fiery Singapore chili glaze paired with velvet white garlic snow emulsion.",
+    "order": 2
+  },
+  {
+    "id": "recipe-royal-thai-seabass",
+    "title": "Royal Thai Crispy Sea Bass with Emerald Green Curry Velouté",
+    "image": "/images/gallery/creation-03.jpg",
+    "description": "Crispy skin-on sea bass fillet resting in slow-simmered kaffir lime and sweet basil emerald green curry reduction, crowned with lemongrass julienne and crisp chili threads.",
+    "order": 3
+  },
+  {
+    "id": "recipe-nepalese-thali",
+    "title": "Authentic Himalayan Royal Thali & Hand-Pleated Momo",
+    "image": "/images/gallery/creation-05.jpg",
+    "description": "Traditional gleaming brass kasa thali celebrating Nepal's indigenous culinary heritage — smoked mountain timur tomato achar, black lentil dal, spiced curry, and artisanal momo.",
+    "order": 4
+  }
+]

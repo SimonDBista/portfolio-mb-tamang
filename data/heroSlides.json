@@ -1,0 +1,23 @@
+[
+  {
+    "id": "hero-1",
+    "src": "/images/hero/hero-1.jpg",
+    "alt": "Chef M.B. Tamang Master Omakase Sushi and Sashimi Platter",
+    "subcaption": "Master Sushi Craft & Omakase Precision",
+    "order": 1
+  },
+  {
+    "id": "hero-2",
+    "src": "/images/hero/hero-2.jpg",
+    "alt": "Chef M.B. Tamang Pan Asian Yin-Yang Seafood Artistry",
+    "subcaption": "Pan Asian & Yin-Yang Gastronomy",
+    "order": 2
+  },
+  {
+    "id": "hero-3",
+    "src": "/images/hero/hero-3.jpg",
+    "alt": "Chef M.B. Tamang Live Mongolian Fire Cooking Theatre",
+    "subcaption": "22+ Years of International Kitchen Mastery",
+    "order": 3
+  }
+]
