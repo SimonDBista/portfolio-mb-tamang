@@ -6,7 +6,7 @@ import { cookies } from 'next/headers';
 const JWT_SECRET = process.env.JWT_SECRET || 'super-secret-master-chef-mb-tamang-portfolio-key-2026';
 const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'admin';
 const SCRYPT_SALT = process.env.ADMIN_SALT || 'chefmbtamang2026_salt_987';
-const DEFAULT_SCRYPT_HASH = '6051cfcc7ddc11e259fb394e9c4e6396dc1ca47cd4bd964c6744962db5e0276095cb1ce0eed712b4466bce83ee6efa547b6ed0a56213a7497057a2125200a0c0';
+const DEFAULT_SCRYPT_HASH = 'a88d8ddf7bd8c376b8b129aeaaabaaeae5c12cd3b3fa1bd94ef817cfb383dc21dd8e5ed7726cecf3bf9791cb7471dd1e639ab5fa8aead538a439db8366971d6b';
 const ADMIN_PASSWORD_HASH = process.env.ADMIN_PASSWORD_HASH || DEFAULT_SCRYPT_HASH;
 
 export interface AdminPayload {
