@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://manbahadurtamang.com.np';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -125,6 +125,10 @@ export default function RootLayout({
           'Chef M.B. Tamang (Man Bahadur Tamang) is a Master Sushi Chef, Executive Chef, Culinary Arts Instructor, Pan Asian Cuisine Specialist, and Nepalese Food Advocate with over 22 years of international culinary experience across Nepal, India, Thailand, Bangladesh, and China.',
         image: `${siteUrl}/images/chef/mb-tamang.jpg`,
         url: siteUrl,
+        sameAs: [
+          'https://manbahadurtamang.com.np',
+          'https://github.com/SimonDBista/portfolio-mb-tamang',
+        ],
         nationality: {
           '@type': 'Country',
           name: 'Nepal',
