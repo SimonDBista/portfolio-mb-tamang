@@ -6,16 +6,20 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://manbahadurtamang.co
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Chef M.B. Tamang | Master Sushi Chef, Executive Chef & Culinary Instructor',
-    template: '%s | Chef M.B. Tamang',
+    default: 'Chef MB Tamang (Chef Man Bahadur Tamang) | Master Sushi & Executive Chef',
+    template: '%s | Chef MB Tamang (Man Bahadur Tamang)',
   },
   description:
-    'Official portfolio of Master Chef M.B. Tamang (Man Bahadur Tamang) — Master Sushi Chef, Executive Chef, Culinary Arts Instructor, Nepalese Food Advocate, and Pan Asian Cuisine Specialist with over 22 years of international culinary mastery across Nepal, India, Thailand, Bangladesh, and China.',
-  applicationName: 'Chef M.B. Tamang Portfolio',
+    'Official portfolio of Chef MB Tamang — Chef Man Bahadur Tamang (Chef M.B. Tamang), Master Sushi Chef, Executive Chef, Culinary Arts Instructor, Nepalese Food Advocate, and Pan Asian Cuisine Specialist with 22+ years of experience across Nepal, India, Thailand, Bangladesh, and China.',
+  applicationName: 'Chef MB Tamang — Chef Man Bahadur Tamang Portfolio',
   keywords: [
+    'Chef MB Tamang',
     'Chef M.B. Tamang',
+    'Chef Man Bahadur Tamang',
     'Man Bahadur Tamang',
-    'Master Chef M.B. Tamang',
+    'MB Tamang',
+    'Master Chef MB Tamang',
+    'Master Chef Man Bahadur Tamang',
     'Master Sushi Chef Nepal',
     'Executive Chef Kathmandu',
     'Culinary Arts Instructor Nepal',
@@ -43,23 +47,23 @@ export const metadata: Metadata = {
     telephone: false,
   },
   openGraph: {
-    title: 'Chef M.B. Tamang | Master Sushi Chef & Executive Chef',
+    title: 'Chef MB Tamang (Chef Man Bahadur Tamang) | Master Sushi & Executive Chef',
     description:
-      'Master Sushi Chef, Executive Chef, Culinary Arts Instructor, and Nepalese Food Advocate with over 22 years of international experience across Nepal, India, Thailand, Bangladesh, and China.',
+      'Official portfolio of Chef MB Tamang (Chef Man Bahadur Tamang) — Master Sushi Chef, Executive Chef, Culinary Arts Instructor, and Nepalese Food Advocate with 22+ years of international culinary mastery.',
     url: siteUrl,
-    siteName: 'Chef M.B. Tamang Portfolio',
+    siteName: 'Chef MB Tamang — Chef Man Bahadur Tamang',
     images: [
       {
         url: '/images/chef/mb-tamang.jpg',
         width: 1200,
         height: 1500,
-        alt: 'Chef M.B. Tamang - Master Sushi Chef & Executive Chef Portrait',
+        alt: 'Chef MB Tamang (Chef Man Bahadur Tamang) - Master Sushi Chef & Executive Chef Portrait',
       },
       {
         url: '/images/hero/hero-1.jpg',
         width: 1920,
         height: 1080,
-        alt: 'Chef M.B. Tamang Master Omakase Sushi & Culinary Artistry',
+        alt: 'Chef MB Tamang Master Omakase Sushi & Culinary Artistry',
       },
     ],
     locale: 'en_US',
@@ -67,9 +71,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Chef M.B. Tamang | Master Sushi Chef & Executive Chef',
+    title: 'Chef MB Tamang (Chef Man Bahadur Tamang) | Master Sushi & Executive Chef',
     description:
-      'Official portfolio of Master Chef M.B. Tamang. Over 22 years of Pan Asian mastery, Japanese sushi artistry, culinary education, and Nepalese food advocacy.',
+      'Official portfolio of Chef MB Tamang (Chef Man Bahadur Tamang). Over 22 years of Pan Asian mastery, Japanese sushi artistry, culinary education, and Nepalese food advocacy.',
     images: ['/images/chef/mb-tamang.jpg'],
   },
   robots: {
@@ -113,11 +117,15 @@ export default function RootLayout({
       {
         '@type': 'Person',
         '@id': `${siteUrl}/#person`,
-        name: 'M.B. Tamang',
+        name: 'Man Bahadur Tamang',
         alternateName: [
+          'Chef MB Tamang',
           'Chef M.B. Tamang',
-          'Man Bahadur Tamang',
-          'Master Chef M.B. Tamang',
+          'Chef Man Bahadur Tamang',
+          'MB Tamang',
+          'M.B. Tamang',
+          'Master Chef MB Tamang',
+          'Master Chef Man Bahadur Tamang',
           'Master Sushi Chef M.B. Tamang',
         ],
         jobTitle: 'Master Sushi Chef, Executive Chef & Culinary Arts Instructor',
@@ -204,24 +212,26 @@ export default function RootLayout({
         '@type': 'ProfilePage',
         '@id': `${siteUrl}/#webpage`,
         url: siteUrl,
-        name: 'Chef M.B. Tamang | Master Sushi Chef & Executive Chef Portfolio',
+        name: 'Chef MB Tamang (Chef Man Bahadur Tamang) | Master Sushi & Executive Chef Portfolio',
         isPartOf: {
           '@type': 'WebSite',
           '@id': `${siteUrl}/#website`,
-          name: 'Chef M.B. Tamang',
+          name: 'Chef MB Tamang',
+          alternateName: ['Chef Man Bahadur Tamang', 'Chef M.B. Tamang', 'Man Bahadur Tamang'],
           url: siteUrl,
         },
         about: { '@id': `${siteUrl}/#person` },
         mainEntity: { '@id': `${siteUrl}/#person` },
         description:
-          'Official portfolio of Master Chef M.B. Tamang showcasing 22+ years of culinary mastery, Japanese sushi, Pan Asian cuisine, Nepalese food advocacy, awards, and teaching leadership.',
+          'Official portfolio of Chef MB Tamang (Chef Man Bahadur Tamang) showcasing 22+ years of culinary mastery, Japanese sushi, Pan Asian cuisine, Nepalese food advocacy, awards, and teaching leadership.',
         inLanguage: 'en',
       },
       {
         '@type': 'WebSite',
         '@id': `${siteUrl}/#website`,
         url: siteUrl,
-        name: 'Chef M.B. Tamang',
+        name: 'Chef MB Tamang',
+        alternateName: ['Chef Man Bahadur Tamang', 'Chef M.B. Tamang', 'Man Bahadur Tamang'],
         publisher: { '@id': `${siteUrl}/#person` },
       },
       {
@@ -230,10 +240,10 @@ export default function RootLayout({
         mainEntity: [
           {
             '@type': 'Question',
-            name: 'Who is Chef M.B. Tamang?',
+            name: 'Who is Chef MB Tamang (Chef Man Bahadur Tamang)?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Chef M.B. Tamang (Man Bahadur Tamang) is a Master Sushi Chef, Executive Chef, Culinary Arts Instructor, Pan Asian Cuisine Specialist, and Nepalese Food Advocate from Nepal with over 22 years of international culinary experience across Nepal, India, Thailand, Bangladesh, and China.',
+              text: 'Chef MB Tamang, also known as Chef Man Bahadur Tamang (Chef M.B. Tamang), is a Master Sushi Chef, Executive Chef, Culinary Arts Instructor, Pan Asian Cuisine Specialist, and Nepalese Food Advocate from Nepal with over 22 years of international culinary experience across Nepal, India, Thailand, Bangladesh, and China.',
             },
           },
           {
